@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles\\TRADING_GOD.dir\\src\\Model\\LongOrder.cpp.obj",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

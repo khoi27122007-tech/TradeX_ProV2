@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeX Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div>
+        <p class="brand-mark">TradeX Pro</p>
+        <h1 class="brand-title">Phong dieu khien trader</h1>
+        <p class="brand-copy">Nap tien bang QR, theo doi gia BTC realtime va quan ly giao dich trong cung mot noi.</p>
+      </div>
+
+      <nav class="nav-stack">
+        <button onclick="go('#dashboard')" id="nav-dashboard">Dashboard</button>
+        <button onclick="go('#wallet')" id="nav-wallet">Vi tien</button>
+        <button onclick="go('#trade')" id="nav-trade">Giao dich</button>
+      </nav>
+
+      <div class="sidebar-balance">
+        <span>So du kha dung</span>
+        <strong id="sidebar-balance">0 VND</strong>
+      </div>
+    </aside>
+
+    <main class="main" id="app"></main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

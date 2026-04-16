@@ -1,0 +1,67 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/admin/CLionProjects/TRADING_GOD/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/admin/CLionProjects/TRADING_GOD",
+	"dir-top-bld" : "C:/Users/admin/CLionProjects/TRADING_GOD/cmake-build-debug",
+	"dir-top-src" : "C:/Users/admin/CLionProjects/TRADING_GOD",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/admin/CLionProjects/TRADING_GOD/cmake-build-debug/CMakeFiles/TRADING_GOD.dir",
+	"sources" : 
+	{
+		"CMakeFiles/TRADING_GOD.dir/src/Controller/noi_thua_lo.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Controller/noi_thua_lo.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/Exception.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/Exception.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/LongOrder.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/LongOrder.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/Order.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/Order.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/ShortOrder.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/ShortOrder.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/Trade.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/Trade.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/Model/Vidientu.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/Model/Vidientu.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/View/giaodien.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/View/giaodien.cpp"
+		},
+		"CMakeFiles/TRADING_GOD.dir/src/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/admin/CLionProjects/TRADING_GOD/src/main.cpp"
+		}
+	}
+}

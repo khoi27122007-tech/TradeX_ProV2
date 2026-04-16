@@ -1,0 +1,19 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/TRADING_GOD.dir/src/main.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/Exception.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/Trade.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/Order.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/Vidientu.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/View/giaodien.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Controller/noi_thua_lo.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/LongOrder.cpp.obj: dyndep
+
+build CMakeFiles/TRADING_GOD.dir/src/Model/ShortOrder.cpp.obj: dyndep
+
